@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://concretehamilton.com/</loc>
+    <lastmod>2026-07-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://concretehamilton.com/assets/img/hero.jpg</image:loc><image:title>Stamped concrete driveway Hamilton ON</image:title></image:image>
+    <image:image><image:loc>https://concretehamilton.com/assets/img/work-1.jpg</image:loc><image:title>Stamped concrete patio and pool surround Hamilton ON</image:title></image:image>
+    <image:image><image:loc>https://concretehamilton.com/assets/img/work-2.jpg</image:loc><image:title>Concrete pool deck Stoney Creek ON</image:title></image:image>
+  </url>
+</urlset>
